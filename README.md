@@ -32,8 +32,8 @@ Mon parcours en développement web s'est progressivement orienté vers les syst�
 
 | Projet | Description |
 | --- | --- |
-| [CryptoML](https://github.com/Ax-07/CryptoML) | Pipeline de machine learning supervisé avec LightGBM : ingestion, préparation de variables, séparation temporelle et évaluation des modèles. |
-| [Crypto Scanner V2](https://github.com/Ax-07/crypto-scanner-v2) | Application expérimentale d'analyse de données de marché : backend FastAPI, interface React, données historiques, WebSockets et évaluation de signaux. |
+| [CryptoML](https://github.com/Ax07-AI/CryptoML) | Pipeline de machine learning supervisé avec LightGBM : ingestion, préparation de variables, séparation temporelle et évaluation des modèles. |
+| [Crypto Scanner V2](https://github.com/Ax07-AI/crypto-scanner-v2) | Application expérimentale d'analyse de données de marché : backend FastAPI, interface React, données historiques, WebSockets et évaluation de signaux. |
 
 ### Applications métier et développement full stack
 
