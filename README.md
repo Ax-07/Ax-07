@@ -26,7 +26,7 @@ Mon parcours en développement web s'est progressivement orienté vers les syst�
 | Projet | Description |
 | --- | --- |
 | [AI Enterprise — Command HQ](https://github.com/Ax07-AI/ai-enterprise-studio) | Plateforme locale expérimentale d'agents IA spécialisés pour des processus métier : orchestration des missions, intégration de LLM, validation humaine, budgets, traçabilité et supervision. |
-| [AI Enterprise Studio](https://github.com/Ax-07/AI_Enterprise_Studio) | Environnement expérimental d'orchestration et d'automatisation : workflows n8n, webhooks authentifiés, connecteurs Python, Docker et tests d'intégration. |
+| [AI Enterprise Studio — prototype n8n](https://github.com/Ax07-AI/ai-enterprise-studio-n8n) | Prototype historique archivé : orchestration et automatisation via n8n, webhooks authentifiés, connecteurs Python, Docker et tests d'intégration. |
 
 ### Machine learning et traitement de données
 
