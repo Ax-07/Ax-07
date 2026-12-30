@@ -6,7 +6,7 @@ Je conçois et développe des applications web et des prototypes logiciels qui a
 
 Mon parcours en développement web s'est progressivement orienté vers les systèmes multi-agents, l'intégration de modèles de langage (LLM), l'automatisation de processus métier et le machine learning. Je m'intéresse particulièrement aux solutions IA utiles, traçables et maîtrisables, avec une place centrale pour la supervision humaine.
 
-**[Portfolio professionnel](https://portfolio-perso-2025.vercel.app)** · **[Code du portfolio](https://github.com/Ax-07/portfolio_perso_2025)**
+**[Portfolio professionnel](https://www.ax-07.fr/)** · **[Code du portfolio](https://github.com/Ax-07/portfolio_perso_2025)**
 
 ## Domaines de compétences
 
